@@ -1,0 +1,9 @@
+{
+  "name": "Woodland Affairs",
+  "short_name": "Woodland",
+  "description": "North Indian dining where food meets the wild.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#091710",
+  "theme_color": "#173327"
+}
