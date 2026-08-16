@@ -40,3 +40,4 @@ yarn-error.log*
 /work/
 /.npm-cache/
 /.pnpm-store/
+/*-site.tar.gz
